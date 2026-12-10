@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: arxiv
-  version: "4.1.0"
+  version: "4.1.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/arxiv-${{ version }}.tar.gz
-  sha256: 9d64901c63369a62fbc90930d03f604cb60312bda56b2894ca6d733be69c3515
+  sha256: a4119d19ec6544583a9062edd0f69af1cad6ccceba9e1153ca8cbab631a3e10f
 
 build:
   number: 0
